@@ -55,7 +55,7 @@ function calculateBulDiscount(
   discountThreshold,
   discountRate
 ) {
-  if (quantity > discountThreshold) {
+  if (quantity >= discountThreshold) {
     const discountedPrice = price * (1 - discountRate / 100);
     return discountedPrice * quantity;
   } else {
